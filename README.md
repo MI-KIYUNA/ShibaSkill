@@ -9,3 +9,14 @@ miyuji@Mac my-next-project % npm run dev
 ```
 
 ## リポジトリの構造
+
+```code
+
+MyNextApp/
+├── my-next-project/           → /プロジェクト
+├── study/                     → /勉強内容のメモ
+├── README/                    → /このドキュメント
+│
+
+
+```
