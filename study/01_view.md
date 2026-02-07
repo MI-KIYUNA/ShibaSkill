@@ -3,7 +3,7 @@
 app フォルダ内の フォルダ構造 がそのままURLになります：
 
 
-
+```code
 app/
 ├── page.tsx              → /
 ├── about/
@@ -12,3 +12,5 @@ app/
 │   ├── page.tsx          → /blog
 │   └── [id]/
 │       └── page.tsx      → /blog/123 (動的ルート)
+
+```
