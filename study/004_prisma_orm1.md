@@ -132,7 +132,7 @@ model User {
 ### 5. `.env` ファイル
 
 ```env
-DATABASE_URL="postgresql://username:password@localhost:5432/mydb?schema=public"
+DATABASE_URL="postgresql://username:password@*******"
 ```
 
 ---
