@@ -5,11 +5,13 @@
 **Prisma**は、Node.jsとTypeScriptアプリケーション向けの次世代ORM（Object-Relational Mapping）ツールです。
 
 ### ORMとは？
+
 - データベースとアプリケーションの間に立つ抽象化レイヤー
 - SQLを直接書かずに、プログラミング言語でデータベース操作ができる
 - オブジェクト指向とリレーショナルデータベースの橋渡し役
 
 ### Prismaの役割
+
 - データベーススキーマの定義と管理
 - 型安全なデータベースクエリの実行
 - マイグレーション管理
@@ -20,6 +22,7 @@
 ## ✨ 主な特徴
 
 ### 1. 型安全（Type Safety）
+
 - TypeScriptとの高い親和性
 - コンパイル時にエラーを検知
 - IDEの自動補完が効く
@@ -33,10 +36,12 @@ const user = await prisma.user.findUnique({
 ```
 
 ### 2. 自動生成（Auto-Generation）
+
 - `schema.prisma`からデータベースモデル、型、クライアントAPIを自動生成
 - スキーマを変更すると自動的にTypeScriptの型も更新される
 
 ### 3. 直感的なクエリAPI
+
 - SQLを書かずに直感的にデータ操作
 - メソッドチェーンで複雑なクエリも簡潔に記述
 
@@ -49,10 +54,12 @@ const users = await prisma.user.findMany({
 ```
 
 ### 4. マイグレーション管理
+
 - スキーマ変更をバージョン管理
 - 開発環境と本番環境のデータベースを同期
 
 ### 5. 複数データベース対応
+
 - PostgreSQL
 - MySQL
 - SQLite
@@ -61,6 +68,7 @@ const users = await prisma.user.findMany({
 - CockroachDB
 
 ### 6. 強力なツール群
+
 - **Prisma Client** - 型安全なデータベースクライアント
 - **Prisma Migrate** - マイグレーション管理ツール
 - **Prisma Studio** - データベースのGUIツール（ブラウザで操作可能）
@@ -76,13 +84,14 @@ npm install @prisma/client
 npm install -D prisma
 ```
 
-### 2. Prisma初期���
+### 2. Prisma初期化
 
 ```bash
 npx prisma init
 ```
 
 これで以下のファイルが作成されます：
+
 - `prisma/schema.prisma` - データベーススキーマ定義ファイル
 - `.env` - 環境変数ファイル（DATABASE_URLなど）
 
